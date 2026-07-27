@@ -1,0 +1,20 @@
+{
+  "name": "demoblaze-store",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "prepare": "husky install",
+    "precommit": "git add . ",
+    "commit": "git cz && node .husky/push.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/k6": "^2.0.1",
+    "git-cz": "^4.9.0",
+    "husky": "^9.1.7"
+  }
+}

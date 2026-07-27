@@ -1,0 +1,23 @@
+{
+  "scenarios": {
+    "smoke": {
+      "stages": [
+        { "duration": "5s", "target": 1 }
+      ],
+      "thresholds": {
+        "http_req_failed": ["rate<0.01"],
+        "http_req_duration": ["p(95)<800"]
+      }
+    },
+    "load": {
+      "stages": [
+        { "duration": "2m", "target": 50 },
+        { "duration": "3m", "target": 100 }
+      ],
+      "thresholds": {
+        "http_req_failed": ["rate<0.02"],
+        "http_req_duration": ["p(95)<1000"]
+      }
+    }
+  }
+}
