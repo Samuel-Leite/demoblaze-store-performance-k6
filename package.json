@@ -6,7 +6,12 @@
   "scripts": {
     "prepare": "husky install",
     "precommit": "git add . ",
-    "commit": "git cz && node .husky/push.js"
+    "commit": "git cz && node .husky/push.js",
+    "test:smoke": "k6 run --env RUN_ENV=qa --env SCENARIO=smoke tests/login.js",
+    "test:load": "k6 run --env RUN_ENV=qa --env SCENARIO=load tests/login.js",
+    "test:stress": "k6 run --env RUN_ENV=qa --env SCENARIO=stress tests/login.js",
+    "test:spike": "k6 run --env RUN_ENV=qa --env SCENARIO=spike tests/login.js",
+    "test:soak": "k6 run --env RUN_ENV=qa --env SCENARIO=soak tests/login.js"
   },
   "keywords": [],
   "author": "",
